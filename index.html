@@ -47,7 +47,7 @@
     min-height:100vh;display:flex;align-items:center;color:var(--cream);position:relative;
     background:
       linear-gradient(180deg,rgba(20,36,28,.55) 0%,rgba(20,36,28,.45) 45%,rgba(20,36,28,.88) 100%),
-      url("images/ban-gioc.jpg"),
+      url("ban-gioc.jpg"),
       url("https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c.jpg?width=1920"),
       linear-gradient(160deg,#2b4638,#1e3329);
     background-size:cover;background-position:center;background-attachment:fixed;
@@ -87,7 +87,9 @@
   .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
   .card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid #ebe4d3;transition:transform .25s, box-shadow .25s}
   .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,51,41,.12)}
-  .card .ph{height:150px;display:flex;align-items:center;justify-content:center;font-size:2.6rem}
+  .card .ph{height:200px;display:flex;align-items:center;justify-content:center;font-size:2.6rem;position:relative;overflow:hidden}
+  .card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .card:hover .ph img{transform:scale(1.06)}
   .card .body{padding:22px}
   .card h3{color:var(--forest);font-size:1.2rem;margin-bottom:8px}
   .card p{color:var(--muted);font-size:.95rem}
@@ -152,7 +154,7 @@
     color:var(--cream);text-align:center;
     background:
       linear-gradient(rgba(20,36,28,.86),rgba(20,36,28,.92)),
-      url("images/ban-gioc.jpg"),
+      url("ban-gioc.jpg"),
       url("https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c.jpg?width=1600"),
       var(--forest);
     background-size:cover;background-position:center;
@@ -260,12 +262,13 @@
       <div class="line"></div>
     </div>
     <div class="grid-3">
-      <article class="card reveal"><div class="ph g1">🌊</div><div class="body"><h3>Thác Bản Giốc</h3><p>Thác nước nhiều tầng hùng vĩ trên sông Quây Sơn, đẹp nhất vào mùa nước từ tháng 6 đến tháng 10.</p></div></article>
-      <article class="card reveal"><div class="ph g2">🪨</div><div class="body"><h3>Động Ngườm Ngao</h3><p>Hang động đá vôi với hệ thống thạch nhũ kỳ ảo, chỉ cách thác Bản Giốc một quãng ngắn.</p></div></article>
-      <article class="card reveal"><div class="ph g3">⛰️</div><div class="body"><h3>Núi Mắt Thần</h3><p>Ngọn núi có lỗ thủng xuyên qua như “con mắt”, điểm check-in nổi tiếng giữa cánh đồng xanh.</p></div></article>
-      <article class="card reveal"><div class="ph g4">💧</div><div class="body"><h3>Suối Lê-nin – Pác Bó</h3><p>Dòng suối xanh ngọc giữa núi rừng, gắn với khu di tích lịch sử Pác Bó.</p></div></article>
-      <article class="card reveal"><div class="ph g5">🏡</div><div class="body"><h3>Làng đá Khuổi Ky</h3><p>Ngủ nhà sàn đá cổ của người Tày, nghe hát Then, đàn Tính bên bếp lửa.</p></div></article>
-      <article class="card reveal"><div class="ph g6">🍜</div><div class="body"><h3>Ẩm thực bản địa</h3><p>Vịt quay bảy vị, phở chua, bánh cuốn nước xương và hạt dẻ Trùng Khánh.</p></div></article>
+      <!-- ẢNH TỰ CHỌN: đặt ảnh cùng chỗ với index.html, đúng tên file bên dưới. Chưa có ảnh thì thẻ tự hiện nền màu + biểu tượng. -->
+      <article class="card reveal"><div class="ph g1">🌊<img src="ban-gioc.jpg" alt="Thác Bản Giốc" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Thác Bản Giốc</h3><p>Thác nước nhiều tầng hùng vĩ trên sông Quây Sơn, đẹp nhất vào mùa nước từ tháng 6 đến tháng 10.</p></div></article>
+      <article class="card reveal"><div class="ph g2">🦇<img src="nguom-ngao.jpg" alt="Động Ngườm Ngao" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Động Ngườm Ngao</h3><p>Hang động đá vôi với hệ thống thạch nhũ kỳ ảo, chỉ cách thác Bản Giốc một quãng ngắn.</p></div></article>
+      <article class="card reveal"><div class="ph g3">⛰️<img src="mat-than.jpg" alt="Núi Mắt Thần" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Núi Mắt Thần</h3><p>Ngọn núi có lỗ thủng xuyên qua như “con mắt”, điểm check-in nổi tiếng giữa cánh đồng xanh.</p></div></article>
+      <article class="card reveal"><div class="ph g4">💧<img src="pac-po.jpg" alt="Suối Lê-nin – Pác Bó" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Suối Lê-nin – Pác Bó</h3><p>Dòng suối xanh ngọc giữa núi rừng, gắn với khu di tích lịch sử Pác Bó.</p></div></article>
+      <article class="card reveal"><div class="ph g5">🏡<img src="khuoi-ky.jpg" alt="Làng đá Khuổi Ky" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Làng đá Khuổi Ky</h3><p>Ngủ nhà sàn đá cổ của người Tày, nghe hát Then, đàn Tính bên bếp lửa.</p></div></article>
+      <article class="card reveal"><div class="ph g6">🍜<img src="am-thuc.jpg" alt="Ẩm thực bản địa Cao Bằng" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Ẩm thực bản địa</h3><p>Vịt quay bảy vị, phở chua, bánh cuốn nước xương và hạt dẻ Trùng Khánh.</p></div></article>
     </div>
   </div>
 </section>
