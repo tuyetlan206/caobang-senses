@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cao Bằng Senses – Tour trải nghiệm địa phương Cao Bằng</title>
+<meta name="description" content="Cao Bằng Senses – tour trải nghiệm nhóm nhỏ 2N1Đ, 3N2Đ tại Công viên địa chất toàn cầu UNESCO Non nước Cao Bằng. Đề án bài tập lớn môn Thương mại điện tử.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1e3329;
+    --forest-2:#2b4638;
+    --moss:#4f6b52;
+    --sage:#9fb08f;
+    --gold:#c8a24e;
+    --gold-soft:#e3cf98;
+    --cream:#f3eee2;
+    --paper:#faf7f0;
+    --ink:#2a2a24;
+    --muted:#6b6a5e;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:16px}
+  h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;line-height:1.25}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1120px,92%);margin:0 auto}
+
+  /* ---------- Header ---------- */
+  header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s, box-shadow .3s}
+  header.scrolled{background:rgba(30,51,41,.94);backdrop-filter:blur(6px);box-shadow:0 2px 14px rgba(0,0,0,.15)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:"Lora",serif;font-size:1.25rem;font-weight:600}
+  .brand span{color:var(--gold)}
+  .brand svg{width:30px;height:30px}
+  .nav ul{display:flex;gap:28px;list-style:none}
+  .nav ul a{color:var(--cream);text-decoration:none;font-size:.95rem;opacity:.9}
+  .nav ul a:hover{color:var(--gold-soft)}
+  .menu-btn{display:none;background:none;border:0;color:var(--cream);font-size:1.6rem;cursor:pointer}
+
+  /* ---------- Hero: thác Bản Giốc ---------- */
+  .hero{
+    min-height:100vh;display:flex;align-items:center;color:var(--cream);position:relative;
+    background:
+      linear-gradient(180deg,rgba(20,36,28,.55) 0%,rgba(20,36,28,.45) 45%,rgba(20,36,28,.88) 100%),
+      url("images/ban-gioc.jpg"),
+      url("https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c.jpg?width=1920"),
+      linear-gradient(160deg,#2b4638,#1e3329);
+    background-size:cover;background-position:center;background-attachment:fixed;
+  }
+  .hero-inner{padding:140px 0 90px;max-width:720px}
+  .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);border:1px solid rgba(227,207,152,.5);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .hero h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:18px}
+  .hero h1 em{color:var(--gold);font-style:italic}
+  .hero p{font-size:1.1rem;opacity:.92;margin-bottom:32px;max-width:600px}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+  .tags span{background:rgba(243,238,226,.12);border:1px solid rgba(243,238,226,.25);padding:6px 14px;border-radius:999px;font-size:.88rem}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:500;transition:transform .2s, background .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:var(--forest)}
+  .btn-gold:hover{background:var(--gold-soft)}
+  .btn-ghost{border:1px solid var(--cream);color:var(--cream);margin-left:10px}
+  .btn-ghost:hover{background:rgba(243,238,226,.12)}
+
+  /* ---------- Sections ---------- */
+  section{padding:96px 0}
+  .head{text-align:center;max-width:680px;margin:0 auto 54px}
+  .head .kicker{color:var(--moss);font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+  .head h2{font-size:clamp(1.8rem,3.5vw,2.5rem);color:var(--forest);margin:10px 0 14px}
+  .head p{color:var(--muted)}
+  .line{width:60px;height:3px;background:var(--gold);margin:0 auto;border-radius:3px}
+
+  /* About */
+  .about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+  .about-grid p{margin-bottom:14px;color:#3d3c33}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:var(--paper);border:1px solid #e4dccb;border-radius:var(--radius);padding:22px}
+  .stat b{display:block;font-family:"Lora",serif;font-size:1.9rem;color:var(--forest)}
+  .stat small{color:var(--muted)}
+
+  /* Destinations */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid #ebe4d3;transition:transform .25s, box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,51,41,.12)}
+  .card .ph{height:150px;display:flex;align-items:center;justify-content:center;font-size:2.6rem}
+  .card .body{padding:22px}
+  .card h3{color:var(--forest);font-size:1.2rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .g1{background:linear-gradient(135deg,#4f6b52,#2b4638)}
+  .g2{background:linear-gradient(135deg,#6b7f58,#3c5240)}
+  .g3{background:linear-gradient(135deg,#8a8a5c,#4f6b52)}
+  .g4{background:linear-gradient(135deg,#5f7a68,#2b4638)}
+  .g5{background:linear-gradient(135deg,#9a8452,#5a5a3c)}
+  .g6{background:linear-gradient(135deg,#b48f45,#6b5a34)}
+
+  /* Services */
+  .services{background:var(--forest);color:var(--cream)}
+  .services .head h2{color:var(--cream)}
+  .services .head p{color:var(--sage)}
+  .services .head .kicker{color:var(--gold)}
+  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .svc{background:var(--forest-2);border:1px solid rgba(159,176,143,.2);border-radius:var(--radius);padding:26px 22px}
+  .svc .ic{font-size:1.7rem;margin-bottom:12px}
+  .svc h3{font-family:"Be Vietnam Pro",sans-serif;font-size:1rem;font-weight:600;color:var(--gold-soft);margin-bottom:6px}
+  .svc p{font-size:.9rem;color:#cdd4c4}
+
+  /* Pricing */
+  .pricing{background:var(--cream)}
+  .price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;max-width:900px;margin:0 auto}
+  .plan{background:var(--paper);border:1px solid #e2d9c4;border-radius:18px;padding:36px 32px;position:relative}
+  .plan.featured{border:2px solid var(--gold);background:#fffdf7}
+  .badge{position:absolute;top:-13px;right:24px;background:var(--gold);color:var(--forest);font-size:.78rem;font-weight:600;padding:4px 14px;border-radius:999px}
+  .plan h3{color:var(--forest);font-size:1.5rem}
+  .plan .sub{color:var(--muted);font-size:.92rem;margin-bottom:20px}
+  .price{font-family:"Lora",serif;font-size:2.4rem;color:var(--forest);font-weight:600}
+  .price small{font-family:"Be Vietnam Pro",sans-serif;font-size:.9rem;color:var(--muted);font-weight:400}
+  .plan ul{list-style:none;margin:22px 0 28px}
+  .plan li{padding:8px 0 8px 28px;position:relative;border-bottom:1px dashed #e2d9c4;font-size:.95rem}
+  .plan li::before{content:"✓";position:absolute;left:4px;color:var(--moss);font-weight:600}
+  .plan .btn{width:100%;text-align:center;background:var(--forest);color:var(--cream)}
+  .plan.featured .btn{background:var(--gold);color:var(--forest)}
+  .addon{max-width:900px;margin:28px auto 0;background:var(--paper);border:1px solid #e2d9c4;border-radius:var(--radius);padding:20px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .addon b{color:var(--forest)}
+  .note{max-width:900px;margin:16px auto 0;font-size:.88rem;color:var(--muted);text-align:center}
+
+  /* Itinerary */
+  .itin{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .day{border-left:3px solid var(--gold);padding:4px 0 4px 22px}
+  .day h3{color:var(--forest);font-size:1.15rem;margin-bottom:6px}
+  .day .lbl{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);font-weight:600}
+  .day p{color:var(--muted);font-size:.95rem}
+
+  /* Policy + channels */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  .box{background:#fff;border:1px solid #ebe4d3;border-radius:var(--radius);padding:30px}
+  .box h3{color:var(--forest);margin-bottom:16px;font-size:1.3rem}
+  table{width:100%;border-collapse:collapse;font-size:.93rem}
+  td{padding:10px 6px;border-bottom:1px solid #eee6d4;vertical-align:top}
+  td:last-child{text-align:right;font-weight:600;color:var(--forest)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .chip{background:var(--cream);border:1px solid #e2d9c4;padding:10px 16px;border-radius:10px;font-size:.92rem}
+  .chip b{color:var(--forest);display:block}
+  .chip small{color:var(--muted)}
+
+  /* Contact */
+  .contact{
+    color:var(--cream);text-align:center;
+    background:
+      linear-gradient(rgba(20,36,28,.86),rgba(20,36,28,.92)),
+      url("images/ban-gioc.jpg"),
+      url("https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c.jpg?width=1600"),
+      var(--forest);
+    background-size:cover;background-position:center;
+  }
+  .contact .head h2{color:var(--cream)}
+  .contact .head p{color:var(--sage)}
+  .contact .head .kicker{color:var(--gold)}
+  .contact-cards{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+  .cc{background:rgba(243,238,226,.08);border:1px solid rgba(227,207,152,.35);border-radius:var(--radius);padding:28px 34px;min-width:280px;text-decoration:none;transition:background .2s}
+  .cc:hover{background:rgba(243,238,226,.15)}
+  .cc .ic{font-size:1.8rem}
+  .cc small{display:block;color:var(--sage);margin:6px 0 4px;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem}
+  .cc b{font-size:1.15rem;color:var(--gold-soft);font-weight:500;word-break:break-all}
+
+  footer{background:#152520;color:#a9b3a2;font-size:.85rem;padding:30px 0;text-align:center}
+  footer a{color:var(--gold-soft)}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.show{opacity:1;transform:none}
+
+  /* Responsive */
+  @media (max-width:960px){
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .grid-3,.itin{grid-template-columns:1fr 1fr}
+    .about-grid,.two{grid-template-columns:1fr}
+  }
+  @media (max-width:680px){
+    section{padding:72px 0}
+    .menu-btn{display:block}
+    .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(30,51,41,.97);padding:8px 0}
+    .nav ul.open{display:flex}
+    .nav ul a{display:block;padding:12px 6%}
+    .grid-3,.itin,.svc-grid,.price-grid{grid-template-columns:1fr}
+    .hero{background-attachment:scroll}
+    .btn-ghost{margin:12px 0 0}
+  }
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="brand" aria-label="Cao Bằng Senses">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 26 L11 11 L16 18 L21 8 L30 26 Z" fill="#c8a24e"/><path d="M14 26c0-4 2-6 2-9 0 3 2 5 2 9" stroke="#f3eee2" stroke-width="1.6" fill="none"/></svg>
+      Cao Bằng <span>Senses</span>
+    </a>
+    <button class="menu-btn" aria-label="Mở menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">☰</button>
+    <ul>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#diem-den">Điểm đến</a></li>
+      <li><a href="#dich-vu">Dịch vụ</a></li>
+      <li><a href="#bang-gia">Bảng giá</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="eyebrow">Công viên địa chất toàn cầu UNESCO · Non nước Cao Bằng</span>
+      <h1>Chạm vào Cao Bằng bằng <em>mọi giác quan</em></h1>
+      <p>Tour trải nghiệm nhóm nhỏ 2N1Đ và 3N2Đ từ Hà Nội: ngắm thác Bản Giốc, ngủ nhà sàn đá Khuổi Ky, nghe hát Then, đàn Tính và thưởng thức ẩm thực Tày/Nùng. Đặt chỗ trực tuyến, nhận e-voucher QR.</p>
+      <div class="tags">
+        <span>👥 Nhóm nhỏ 4–10 khách</span>
+        <span>🧭 Local Buddy dẫn đoàn</span>
+        <span>🔄 Đổi lịch miễn phí trước 5 ngày</span>
+      </div>
+      <a href="#bang-gia" class="btn btn-gold">Xem giá tour</a>
+      <a href="#lien-he" class="btn btn-ghost">Liên hệ tư vấn</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="gioi-thieu">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="head" style="text-align:left;margin:0 0 24px">
+        <span class="kicker">Về đề án</span>
+        <h2>Đưa tour trải nghiệm địa phương lên thương mại điện tử trong 12 tháng</h2>
+      </div>
+      <p><strong>Cao Bằng Senses</strong> là sản phẩm du lịch trọn gói được thiết kế để bán trực tuyến. Mỗi gói tour được chuẩn hóa thành “hàng hóa số”: có mã sản phẩm, lịch khởi hành, số chỗ còn trống, giá niêm yết công khai và được phát hành dưới dạng e-voucher có mã QR.</p>
+      <p>Sản phẩm được bán đồng thời trên website riêng, Shopee, TikTok Shop và Klook. Khách hàng mục tiêu là người trẻ đô thị tại Hà Nội (20–35 tuổi) và khách quốc tế sinh sống tại Việt Nam. Đề án hợp tác trực tiếp với cộng đồng Tày/Nùng để tạo thu nhập ổn định cho người dân địa phương.</p>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b>12 tháng</b><small>Lộ trình triển khai đề án</small></div>
+      <div class="stat"><b>2.500</b><small>Lượt khách mục tiêu năm đầu</small></div>
+      <div class="stat"><b>4 kênh</b><small>Website · Shopee · TikTok Shop · Klook</small></div>
+      <div class="stat"><b>500 tr</b><small>Ngân sách khởi điểm (đồng)</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="diem-den">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Điểm đến</span>
+      <h2>Non nước Cao Bằng</h2>
+      <p>Cảnh quan địa chất được UNESCO công nhận năm 2018, kết hợp với văn hóa bản địa và ẩm thực vùng biên.</p>
+      <div class="line"></div>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal"><div class="ph g1">🌊</div><div class="body"><h3>Thác Bản Giốc</h3><p>Thác nước nhiều tầng hùng vĩ trên sông Quây Sơn, đẹp nhất vào mùa nước từ tháng 6 đến tháng 10.</p></div></article>
+      <article class="card reveal"><div class="ph g2">🪨</div><div class="body"><h3>Động Ngườm Ngao</h3><p>Hang động đá vôi với hệ thống thạch nhũ kỳ ảo, chỉ cách thác Bản Giốc một quãng ngắn.</p></div></article>
+      <article class="card reveal"><div class="ph g3">⛰️</div><div class="body"><h3>Núi Mắt Thần</h3><p>Ngọn núi có lỗ thủng xuyên qua như “con mắt”, điểm check-in nổi tiếng giữa cánh đồng xanh.</p></div></article>
+      <article class="card reveal"><div class="ph g4">💧</div><div class="body"><h3>Suối Lê-nin – Pác Bó</h3><p>Dòng suối xanh ngọc giữa núi rừng, gắn với khu di tích lịch sử Pác Bó.</p></div></article>
+      <article class="card reveal"><div class="ph g5">🏡</div><div class="body"><h3>Làng đá Khuổi Ky</h3><p>Ngủ nhà sàn đá cổ của người Tày, nghe hát Then, đàn Tính bên bếp lửa.</p></div></article>
+      <article class="card reveal"><div class="ph g6">🍜</div><div class="body"><h3>Ẩm thực bản địa</h3><p>Vịt quay bảy vị, phở chua, bánh cuốn nước xương và hạt dẻ Trùng Khánh.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="dich-vu">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Gói hỗ trợ</span>
+      <h2>Dịch vụ đã bao gồm trong tour</h2>
+      <p>Trọn gói từ Hà Nội. Bạn chỉ cần đặt chỗ, mọi thứ còn lại đã có người lo.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="ic">🚌</div><h3>Xe giường nằm khứ hồi</h3><p>Hà Nội – Cao Bằng – Hà Nội, quét mã QR khi lên xe.</p></div>
+      <div class="svc reveal"><div class="ic">🚐</div><h3>Xe trung chuyển nội tỉnh</h3><p>Đưa đón giữa các điểm, không phải tự lái đường đèo.</p></div>
+      <div class="svc reveal"><div class="ic">🛖</div><h3>Lưu trú nhà sàn đá</h3><p>Homestay đối tác tại làng Khuổi Ky, sạch sẽ, an toàn.</p></div>
+      <div class="svc reveal"><div class="ic">🍲</div><h3>Bữa ăn đặc sản</h3><p>Các bữa ăn theo lịch trình với món địa phương.</p></div>
+      <div class="svc reveal"><div class="ic">🎟️</div><h3>Vé tham quan</h3><p>Vé vào cửa tất cả điểm trong lịch trình.</p></div>
+      <div class="svc reveal"><div class="ic">🧭</div><h3>Local Buddy</h3><p>Hướng dẫn viên trẻ người Tày/Nùng, hỗ trợ tiếng Anh.</p></div>
+      <div class="svc reveal"><div class="ic">📱</div><h3>E-voucher QR</h3><p>Vé điện tử và cẩm nang chuẩn bị gửi qua Zalo/Email.</p></div>
+      <div class="svc reveal"><div class="ic">💬</div><h3>Tư vấn 24/7</h3><p>Chatbot trả lời mọi lúc; nhân viên phản hồi trong 15 phút (8h–22h).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="bang-gia">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Bảng giá</span>
+      <h2>Giá niêm yết minh bạch</h2>
+      <p>Giá tính theo khách, áp dụng cho đoàn nhóm nhỏ 4–10 người, khởi hành từ Hà Nội.</p>
+      <div class="line"></div>
+    </div>
+    <div class="price-grid">
+      <div class="plan reveal">
+        <h3>Gói 2 ngày 1 đêm</h3>
+        <p class="sub">Phù hợp chuyến đi cuối tuần</p>
+        <div class="price">2.290.000₫ <small>/ khách</small></div>
+        <ul>
+          <li>Thác Bản Giốc, động Ngườm Ngao</li>
+          <li>Núi Mắt Thần</li>
+          <li>1 đêm nhà sàn đá Khuổi Ky</li>
+          <li>Xe giường nằm khứ hồi + xe trung chuyển</li>
+          <li>Bữa ăn đặc sản, vé tham quan</li>
+          <li>Local Buddy đồng hành</li>
+        </ul>
+        <a href="#lien-he" class="btn">Đặt gói 2N1Đ</a>
+      </div>
+      <div class="plan featured reveal">
+        <span class="badge">Trải nghiệm trọn vẹn</span>
+        <h3>Gói 3 ngày 2 đêm</h3>
+        <p class="sub">Đi chậm, ở lâu, hiểu sâu</p>
+        <div class="price">2.990.000₫ <small>/ khách</small></div>
+        <ul>
+          <li>Toàn bộ điểm đến của gói 2N1Đ</li>
+          <li>Thêm Pác Bó – suối Lê-nin</li>
+          <li>2 đêm lưu trú bản địa</li>
+          <li>Đêm giao lưu hát Then, đàn Tính</li>
+          <li>Xe giường nằm khứ hồi + xe trung chuyển</li>
+          <li>Bữa ăn đặc sản, vé tham quan, Local Buddy</li>
+        </ul>
+        <a href="#lien-he" class="btn">Đặt gói 3N2Đ</a>
+      </div>
+    </div>
+    <div class="addon reveal">
+      <div><b>🎁 Combo đặc sản mang về</b> – hạt dẻ Trùng Khánh, lạp sườn hun khói, miến dong; giao tận nhà sau chuyến đi.</div>
+      <div><b>từ ~300.000₫ / combo</b></div>
+    </div>
+    <p class="note">Đặt trên website trước hơn 14 ngày có thể đặt cọc 50%. Thanh toán qua VNPay (QR, Internet Banking), ví MoMo hoặc thẻ quốc tế.</p>
+  </div>
+</section>
+
+<!-- ITINERARY -->
+<section id="lich-trinh">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Lịch trình gợi ý</span>
+      <h2>Một hành trình 3N2Đ</h2>
+      <div class="line"></div>
+    </div>
+    <div class="itin">
+      <div class="day reveal"><span class="lbl">Ngày 1</span><h3>Bản Giốc – Ngườm Ngao</h3><p>Đến Cao Bằng sáng sớm bằng xe giường nằm, ăn sáng phở chua. Tham quan thác Bản Giốc và động Ngườm Ngao, tối nghỉ tại homestay.</p></div>
+      <div class="day reveal"><span class="lbl">Ngày 2</span><h3>Mắt Thần – Khuổi Ky</h3><p>Check-in núi Mắt Thần, về làng đá Khuổi Ky. Bữa tối vịt quay bảy vị, giao lưu hát Then bên bếp lửa nhà sàn.</p></div>
+      <div class="day reveal"><span class="lbl">Ngày 3</span><h3>Pác Bó – Hà Nội</h3><p>Thăm suối Lê-nin, Pác Bó; mua đặc sản Trùng Khánh. Chiều lên xe về Hà Nội.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- POLICY + CHANNELS -->
+<section style="background:var(--cream)">
+  <div class="wrap two">
+    <div class="box reveal">
+      <h3>Chính sách hủy / đổi tour</h3>
+      <table>
+        <tr><td>Báo trước 5 ngày khởi hành</td><td>Hoàn 100% hoặc đổi ngày miễn phí</td></tr>
+        <tr><td>Từ 3 đến 5 ngày</td><td>Hoàn 50%</td></tr>
+        <tr><td>Dưới 3 ngày</td><td>Không hoàn, được chuyển nhượng</td></tr>
+        <tr><td>Bất khả kháng (thiên tai, sạt lở)</td><td>Hoàn 100% hoặc bảo lưu 12 tháng</td></tr>
+      </table>
+    </div>
+    <div class="box reveal">
+      <h3>Đặt tour qua kênh nào?</h3>
+      <div class="chips">
+        <div class="chip"><b>Website</b><small>Giá tốt nhất, đặt cọc 50%</small></div>
+        <div class="chip"><b>Shopee</b><small>E-voucher, săn ưu đãi</small></div>
+        <div class="chip"><b>TikTok Shop</b><small>Video & livestream</small></div>
+        <div class="chip"><b>Klook</b><small>Khách quốc tế, thẻ quốc tế</small></div>
+        <div class="chip"><b>Zalo OA</b><small>Tư vấn, nhận vé điện tử</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="lien-he">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Liên hệ</span>
+      <h2>Sẵn sàng lên đường?</h2>
+      <p>Gửi email hoặc gọi điện để được tư vấn lịch khởi hành và giữ chỗ.</p>
+    </div>
+    <div class="contact-cards">
+      <a class="cc reveal" href="mailto:trantuyetlan206@gmail.com?subject=T%C6%B0%20v%E1%BA%A5n%20tour%20Cao%20B%E1%BA%B1ng%20Senses">
+        <div class="ic">✉️</div><small>Email</small><b>trantuyetlan206@gmail.com</b>
+      </a>
+      <a class="cc reveal" href="tel:+84332699689">
+        <div class="ic">📞</div><small>Điện thoại / Zalo</small><b>0332 699 689</b>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Cao Bằng Senses · Trang web minh họa cho bài tập lớn học phần Thương mại điện tử.</p>
+    <p style="margin-top:6px">Ảnh nền: “Thác Bản Giốc” – Mike Williams, <a href="https://commons.wikimedia.org/wiki/File:Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, giấy phép CC BY-SA 2.5.</p>
+  </div>
+</footer>
+
+<script>
+  // Header đổi nền khi cuộn
+  const header = document.querySelector('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll); onScroll();
+
+  // Đóng menu di động khi chọn mục
+  document.querySelectorAll('.nav ul a').forEach(a =>
+    a.addEventListener('click', () => document.querySelector('.nav ul').classList.remove('open')));
+
+  // Hiệu ứng hiện dần khi cuộn tới
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
